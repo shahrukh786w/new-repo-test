@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | 2605E Working</title>
+    <title>2605E Working</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #1f2937;
+            background: #f8fafc;
+        }
+
+        header {
+            padding: 20px 8%;
+            background: #ffffff;
+        }
+
+        nav {
+            display: flex;
+            justify-content: flex-end;
+            gap: 28px;
+        }
+
+        nav a {
+            color: #1f2937;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #2563eb;
+        }
+
+        .about-us {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            min-height: 500px;
+            padding: 80px 8%;
+            background: linear-gradient(135deg, #eff6ff, #dbeafe);
+        }
+
+        .about-content {
+            max-width: 650px;
+        }
+
+        .about-content h1 {
+            margin: 0 0 20px;
+            color: #1d4ed8;
+            font-size: clamp(2.3rem, 5vw, 4rem);
+        }
+
+        .about-content p {
+            margin: 0 0 18px;
+            color: #4b5563;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .about-card {
+            width: min(100%, 350px);
+            padding: 40px 30px;
+            border-radius: 20px;
+            background: #2563eb;
+            color: #ffffff;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(37, 99, 235, 0.25);
+        }
+
+        .about-card h2 {
+            margin: 0 0 12px;
+            font-size: 2rem;
+        }
+
+        .about-card p {
+            margin: 0;
+            line-height: 1.6;
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            margin: 0 0 20px;
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            line-height: 1.1;
+        }
+
+        .hero p {
+            margin: 0 0 30px;
+            color: #4b5563;
+            font-size: 1.15rem;
+            line-height: 1.7;
+        }
+
+        .hero-button {
+            display: inline-block;
+            padding: 14px 24px;
+            border-radius: 8px;
+            background: #2563eb;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .hero-button:hover {
+            background: #1d4ed8;
+        }
+
+        .hero-image {
+            display: grid;
+            place-items: center;
+            width: min(100%, 360px);
+            aspect-ratio: 1;
+            border-radius: 24px;
+            background: #2563eb;
+            color: #ffffff;
+            font-size: 5rem;
+            box-shadow: 0 20px 40px rgba(37, 99, 235, 0.25);
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 16px;
+            }
+
+            .about-us {
+                flex-direction: column;
+                padding: 60px 8%;
+                text-align: center;
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 60px 8%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <main>
+            <nav>
+                <a href="">Home</a>
+                <a href="#about">About</a>
+                <a href="">Services</a>
+                <a href="">Contact Us</a>
+            </nav>
+        </main>
+    </header>
+
+    <section class="about-us" id="about" aria-labelledby="about-title">
+        <div class="about-content">
+            <h1 id="about-title">2605E About US</h1>
+            <p>
+                Welcome to 2605E Working. We create simple, modern, and effective web experiences
+                that help ideas and businesses grow online.
+            </p>
+            <p>
+                Our focus is on clean design, reliable solutions, and user-friendly experiences
+                that make every interaction meaningful.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h2>Our Mission</h2>
+            <p>To turn creative ideas into valuable digital experiences.</p>
+        </div>
+    </section>
+    <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+            <h1 id="hero-title">Build something amazing.</h1>
+            <p>
+                Create a strong online presence with simple, modern, and effective web solutions
+                designed to help your ideas stand out.
+            </p>
+            <a class="hero-button" href="#contact">Get Started</a>
+        </div>
+
+        <div class="hero-image" aria-hidden="true">✦</div>
+    </section>
+
+</body>
+
+</html>
